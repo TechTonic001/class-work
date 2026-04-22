@@ -12,8 +12,12 @@
   "type": "commonjs",
   "dependencies": {
     "cors": "^2.8.6",
-    "env": "^0.0.2",
+    "dotenv": "^17.4.2",
     "express": "^5.2.1",
     "mongoose": "^9.5.0"
+  },
+  "devDependencies": {
+    "@ljharb/tsconfig": "^0.3.2",
+    "@types/node": "^25.6.0"
   }
 }
